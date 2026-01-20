@@ -3,7 +3,7 @@
 tap homebrew/core
 brew "peco"
 brew "ghq"
-brew "volta"
+brew "fnm"
 
 tap homebrew/cask
 cask "appcleaner"
